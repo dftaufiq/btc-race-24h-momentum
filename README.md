@@ -33,7 +33,7 @@ harness's own fill model:
   90–180, entry 0.4–0.6%, exit −0.2%…−0.4% give the same dev result), so
   it is not a knife-edge fit.
 - Local dev-window result (kit `grade-local`, process driver):
-  **net PnL +$12.16, 4 trades, max drawdown 1.35%, Sharpe ≈ 0.55**.
+  **net PnL +$12.16, 4 trades, max drawdown 1.35%, Sharpe 0.016 (grader)**.
   Same rule on the log-mirrored dev window: **+$16.89, 3 trades**.
   Worst 6-hour sub-window: −$7.37.
 - Reference points: offline optimum with full foresight is +$55.94
